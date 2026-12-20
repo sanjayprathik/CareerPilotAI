@@ -64,56 +64,49 @@ The application includes a skill-based job recommendation feature.
 
 **1. User Login**
 
-\<a href="screenshots/user_login.png" target="\_blank">   \<img src="screenshots/user_login.png" width="700" alt="User Login"> \</a>
+[![User Login](screenshots/user_login.png)](screenshots/user_login.png)
 
 **2. User Dashboard**
 
-\<a href="screenshots/user_dashboard.png" target="\_blank">   \<img src="screenshots/user_dashboard.png" width="700" alt="User Dashboard"> \</a>
+[![User Dashboard](screenshots/user_dashboard.png)](screenshots/user_dashboard.png)
 
 **3. User Profile Management**
 
-\<a href="screenshots/user_profile.png" target="\_blank">   \<img src="screenshots/user_profile.png" width="700" alt="User Profile"> \</a>
+[![User Profile](screenshots/user_profile.png)](screenshots/user_profile.png)
 
 **4. Resume Upload**
 
-\<a href="screenshots/user_resume.png" target="\_blank">   \<img src="screenshots/user_resume.png" width="700" alt="User Resume"> \</a>
+[![Resume Upload](screenshots/user_resume.png)](screenshots/user_resume.png)
 
 **5. Job Search**
 
-\<a href="screenshots/user_jobsearch.png" target="\_blank">   \<img src="screenshots/user_jobsearch.png" width="700" alt="Job Search"> \</a>
+[![Job Search](screenshots/user_jobsearch.png)](screenshots/user_jobsearch.png)
 
 **6. Recommended Jobs**
 
-\<a href="screenshots/user_recommendedjobs.png" target="\_blank">
-&#x20; \<img src="screenshots/user_recommendedjobs.png" width="700" alt="Recommended Jobs">
-\</a>
+[![Recommended Jobs](screenshots/user_recommendedjobs.png)](screenshots/user_recommendedjobs.png)
 
 **7. My Applications**
 
-\<a href="screenshots/user_application.png" target="\_blank">
-&#x20; \<img src="screenshots/user_application.png" width="700" alt="My Applications">
-\</a>
+[![My Applications](screenshots/user_application.png)](screenshots/user_application.png)
 
 ### 🛡️ Admin Module
 
 **1. Admin Dashboard**
 
-\<a href="screenshots/admin_dashboard.png" target="\_blank">
-&#x20; \<img src="screenshots/admin_dashboard.png" width="700" alt="Admin Dashboard">
-\</a>
+[![Admin Dashboard](screenshots/admin_dashboard.png)](screenshots/admin_dashboard.png)
 
 **2. Manage Jobs**
 
-\<a href="screenshots/admin_jobs.png" target="\_blank">   \<img src="screenshots/admin_jobs.png" width="700" alt="Admin Jobs"> \</a>
+[![Manage Jobs](screenshots/admin_jobs.png)](screenshots/admin_jobs.png)
 
 **3. Manage Job Applications**
 
-\<a href="screenshots/admin_jobapplications.png" target="\_blank">   \<img src="screenshots/admin_jobapplications.png" width="700" alt="Admin Job Applications"> \</a>
+[![Manage Applications](screenshots/admin_jobapplications.png)](screenshots/admin_jobapplications.png)
 
 **4. Manage Users**
 
-\<a href="screenshots/admin_manageusers.png" target="\_blank">   \<img src="screenshots/admin_manageusers.png" width="700" alt="Admin Manage Users"> \</a>
-
+[![Manage Users](screenshots/admin_manageusers.png)](screenshots/admin_manageusers.png)
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
