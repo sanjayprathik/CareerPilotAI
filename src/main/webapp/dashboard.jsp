@@ -23,6 +23,7 @@
 <title>CareerPilot AI | Dashboard</title>
 
 <style>
+
 * {
     margin: 0;
     padding: 0;
@@ -35,14 +36,12 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* 
-
 .dashboard-layout {
     display: flex;
     min-height: 100vh;
 }
 
-/* 
+/* Sidebar */
 
 .sidebar {
     width: 260px;
@@ -147,7 +146,7 @@ body {
     background: #35202c;
 }
 
-
+/* Main Content */
 
 .main-content {
     margin-left: 260px;
@@ -181,7 +180,7 @@ body {
     font-size: 13px;
 }
 
-
+/* Hero Section */
 
 .hero-section {
     padding: 38px;
@@ -221,7 +220,7 @@ body {
     padding-right: 25px;
 }
 
-
+/* Overview */
 
 .section-heading {
     margin-bottom: 22px;
@@ -237,7 +236,7 @@ body {
     font-size: 14px;
 }
 
-
+/* Dashboard Cards */
 
 .dashboard-grid {
     display: grid;
@@ -322,7 +321,7 @@ body {
     color: #c4b5fd;
 }
 
-/* 
+/* Resume */
 
 .resume-status {
     display: flex;
@@ -380,7 +379,7 @@ body {
     margin-bottom: 20px;
 }
 
-
+/* Bottom Banner */
 
 .bottom-banner {
     margin-top: 28px;
@@ -408,7 +407,7 @@ body {
     font-size: 35px;
 }
 
-
+/* Footer */
 
 .dash-footer {
     text-align: center;
@@ -417,7 +416,7 @@ body {
     padding: 28px 10px;
 }
 
-
+/* Responsive */
 
 @media (max-width: 1000px) {
     .sidebar {
