@@ -1,0 +1,25 @@
+
+# Java compiled files
+*.class
+bin/
+target/
+
+# Eclipse files
+.settings/
+.classpath
+.project
+
+# Uploaded resumes and user files
+uploads/
+src/main/webapp/uploads/
+
+# Logs
+*.log
+
+# Environment and secret files
+.env
+.env.*
+secrets.properties
+
+# OS files
+.DS_Store
